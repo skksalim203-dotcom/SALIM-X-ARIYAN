@@ -1,0 +1,165 @@
+{
+  "admin": {
+    "password": "b2c35019aeac4f59692fed9f5051fa8dd9af6a547e4172964c2b53ab46e01ac2",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796307347.3829422
+  },
+  "salim": {
+    "password": "fc1f09ab08ebdd072ea6da53a5691abcc18c9163b1be1f0921a5adb50e3f5077",
+    "is_admin": false,
+    "credits": 144,
+    "guilds": [
+      {
+        "guild_id": "3107077297",
+        "clan_id": "3107077297",
+        "count": 4,
+        "region": "BD",
+        "at": 1796307366.1492486
+      },
+      {
+        "guild_id": "3093627684",
+        "clan_id": "3093627684",
+        "count": 4,
+        "region": "BD",
+        "at": 1796308776.3820963
+      },
+      {
+        "guild_id": "3107552378",
+        "clan_id": "3107552378",
+        "count": 4,
+        "region": "BD",
+        "at": 1796311087.6271274
+      },
+      {
+        "guild_id": "3093627684",
+        "clan_id": "3093627684",
+        "count": 4,
+        "region": "BD",
+        "at": 1796350989.907936
+      },
+      {
+        "guild_id": "3093627684",
+        "clan_id": "3093627684",
+        "count": 4,
+        "region": "BD",
+        "at": 1796372448.5401416
+      },
+      {
+        "guild_id": "3093627684",
+        "clan_id": "3093627684",
+        "count": 4,
+        "region": "BD",
+        "at": 1796373580.3263454
+      },
+      {
+        "guild_id": "1313164461",
+        "clan_id": "1313164461",
+        "count": 4,
+        "region": "BD",
+        "at": 1796374885.679855
+      },
+      {
+        "guild_id": "22544899",
+        "clan_id": "22544899",
+        "count": 4,
+        "region": "BD",
+        "at": 1796375232.5227425
+      },
+      {
+        "guild_id": "3093627684",
+        "clan_id": "3093627684",
+        "count": 4,
+        "region": "BD",
+        "at": 1796375892.0005481
+      },
+      {
+        "guild_id": "522668444",
+        "clan_id": "522668444",
+        "count": 4,
+        "region": "BD",
+        "at": 1796395380.7897027
+      },
+      {
+        "guild_id": "161611616",
+        "clan_id": "161611616",
+        "count": 4,
+        "region": "BD",
+        "at": 1796396531.1762207
+      },
+      {
+        "guild_id": "161611611",
+        "clan_id": "161611611",
+        "count": 4,
+        "region": "BD",
+        "at": 1796396548.725482
+      },
+      {
+        "guild_id": "434346468",
+        "clan_id": "434346468",
+        "count": 4,
+        "region": "BD",
+        "at": 1796430602.5578032
+      },
+      {
+        "guild_id": "3107552378",
+        "clan_id": "3107552378",
+        "count": 4,
+        "region": "BD",
+        "at": 1796431974.7511406
+      },
+      {
+        "guild_id": "3107552378",
+        "clan_id": "3107552378",
+        "count": 4,
+        "region": "BD",
+        "at": 1796432024.7997668
+      },
+      {
+        "guild_id": "2224889",
+        "clan_id": "2224889",
+        "count": 4,
+        "region": "BD",
+        "at": 1796432374.6919308
+      },
+      {
+        "guild_id": "3107077297",
+        "clan_id": "3107077297",
+        "count": 4,
+        "region": "BD",
+        "at": 1796432599.5850654
+      },
+      {
+        "guild_id": "64464646",
+        "clan_id": "64464646",
+        "count": 4,
+        "region": "BD",
+        "at": 1796460741.0800967
+      },
+      {
+        "guild_id": "464646",
+        "clan_id": "464646",
+        "count": 4,
+        "region": "BD",
+        "at": 1796524151.3976984
+      }
+    ],
+    "created": 1796307347.5326397
+  },
+  "salim1": {
+    "password": "fc1f09ab08ebdd072ea6da53a5691abcc18c9163b1be1f0921a5adb50e3f5077",
+    "credits": 9996,
+    "created": 1796373111.396499,
+    "guilds": [
+      {
+        "guild_id": "3093627684",
+        "clan_id": "3093627684",
+        "count": 4,
+        "region": "BD",
+        "at": 1796375625.6759324
+      }
+    ],
+    "is_admin": false
+  }
+}
